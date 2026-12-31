@@ -1,0 +1,4 @@
+# One RSS feed address per line. Add or remove sources here.
+https://opportunitydesk.org/feed/
+https://www.opportunitiesforafricans.com/feed/
+https://opportunitiesforyouth.org/feed/
