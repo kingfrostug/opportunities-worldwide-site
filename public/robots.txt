@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://opportunities-worldwide-site.kingfrostug.workers.dev/sitemap.xml
