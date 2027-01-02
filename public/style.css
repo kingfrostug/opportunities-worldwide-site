@@ -79,3 +79,4 @@ button,.btn{background:var(--blue);color:#fff}.cta{font-size:.9rem;padding:8px 1
 .feat a,.cats a,a.row{transition:transform .25s,box-shadow .25s}.feat a:hover,.cats a:hover{transform:translateY(-6px);box-shadow:0 14px 30px #08245c33}a.row:hover{transform:translateX(8px)}
 .cats a>img{transition:transform .5s}.cats a:hover>img{transform:scale(1.07)}.feat i{transition:transform .3s}.feat a:hover i{transform:scale(1.12) rotate(-8deg)}
 }
+@media(max-width:700px){nav{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}nav a{white-space:nowrap}}
